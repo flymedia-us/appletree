@@ -7,8 +7,8 @@ This file is a pointer, not a second copy — two copies drift, and the hosted
 one is the one that is legally operative.
 
 To change the policy, edit
-[`src/pages/appletree/privacy.astro`](https://github.com/flymedia-us/apps/blob/main/src/pages/appletree/privacy.astro)
-in the `flymedia-us/apps` repository. Cloudflare Pages deploys on push to
+`src/pages/appletree/privacy.astro`
+in the private `flymedia-us/website-apps` repository. Cloudflare Pages deploys on push to
 `main`.
 
 ## Summary, for readers of this repository
